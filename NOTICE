@@ -1,0 +1,17 @@
+braarudosphaera-math-lean
+Copyright (c) 2026 Benjamin Stanley Frohman
+ORCID 0009-0006-7068-3718
+Independent Researcher, Texas, United States
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Braarudosphaera_math.lean is the Lean file attached to Benjamin Stanley Frohman's preprint
+"The Geometric, Crystallographic, and Hydrodynamic Blueprint of Braarudosphaera bigelowii"
+(Zenodo draft v1.1.1, DOI 10.5281/zenodo.25139505; concept DOI 10.5281/zenodo.23898535).
+The copy in this repository differs from the attached file only by the added Apache-2.0
+copyright header; every theorem statement and proof is byte-identical to the attached file
+(sha256 c23165afe6829b5c674ff913efc28d185092674a5600b4e78f1c81ceba151614).
+
+Only pure-mathematics steps are checked; no physical or biological claim is certified.
+
+The Lean packaging and CI configuration were prepared with AI assistance (Grok).
