@@ -3,6 +3,7 @@ Copyright (c) 2026 Benjamin Stanley Frohman. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Benjamin Stanley Frohman
 -/
+
 /-
   Braarudosphaera_math.lean
   Machine-checked pure mathematics from:
@@ -11,6 +12,12 @@ Authors: Benjamin Stanley Frohman
   Only the pure-math steps are verified here; no physical/biological claims.
 -/
 import Mathlib
+
+/-!
+# Braarudosphaera_math
+
+Machine-checked Lean 4 module.
+-/
 
 open Real
 

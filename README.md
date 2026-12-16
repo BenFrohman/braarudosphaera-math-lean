@@ -12,7 +12,8 @@ not an author. Author: Benjamin Stanley Frohman.
 
 `Braarudosphaera_math.lean` is the attached file (sha256
 `c23165afe6829b5c674ff913efc28d185092674a5600b4e78f1c81ceba151614`) with only the Apache-2.0
-copyright header prepended. No theorem statement or proof was changed. It checks pure-mathematics
+copyright header prepended (plus one blank line and a module docstring
+`/-! # Braarudosphaera_math ... -/` required by the header check). No theorem statement or proof was changed. It checks pure-mathematics
 steps only; no physical or biological claim of the preprint is certified.
 
 | Theorem | Statement (informal) |
