@@ -9,7 +9,7 @@ import Lake
 /-!
 # lakefile
 
-Lake configuration for the Braarudosphaera bigelowii pure-mathematics module.
+Lake configuration for the Braarudosphaera bigelowii pure-mathematics module and Truth Gate.
 -/
 
 open Lake DSL
@@ -22,5 +22,10 @@ require mathlib from git
 
 @[default_target]
 lean_lib «Braarudosphaera_math» where
-  -- Root module Braarudosphaera_math.lean (attached to Zenodo draft 25139505)
+  -- Root module Braarudosphaera_math.lean
   globs := #[.one `Braarudosphaera_math]
+
+@[default_target]
+lean_lib «Semantics» where
+  -- Truth Gate semantics lock (Semantics.lean)
+  globs := #[.one `Semantics]

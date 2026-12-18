@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "repo": "BenFrohman/braarudosphaera-math-lean",
+  "version": "1.1.2",
+  "zenodo_doi": "10.5281/zenodo.25373019",
+  "zenodo_concept_doi": "10.5281/zenodo.23898535",
+  "status": "locked",
+  "locked_by": "Benjamin Stanley Frohman",
+  "locked_on": "2026-12-18",
+  "toolchain": "leanprover/lean4:v4.30.0",
+  "mathlib_rev": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+  "standard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "semantics_module": "Semantics",
+  "paper": {
+    "path": "manuscript/Braarudosphaera_bigelowii_manuscript.tex",
+    "sha256": "3390e73ba9b0ddd3b35126c8640470d44b3713adf368dc1bcce514b49b722aa9",
+    "section": "Appendix A.4 (Machine-Checked Lean 4 Verification)"
+  },
+  "transcriptionRegionSha256": "23a73a40c815bbc9af0c01ca1394d789d81dab379af5887a21942d7fb251dccd",
+  "paper_claim_sha256": "3105236e3c5e180337efc684067f94da7dc3deb768656402813551203ca233a5",
+  "formal_claim_sha256": "3d0aa7589365eef1614e1cd70af8e02f791204f21eb5286012b701278047d2e5",
+  "theorems": [
+    "Braarudosphaera.euler_closure",
+    "Braarudosphaera.phi_sq",
+    "Braarudosphaera.cos_pi_div_five_eq_phi_half",
+    "Braarudosphaera.skew_algebra",
+    "Braarudosphaera.skew_formula_A",
+    "Braarudosphaera.zero_tilt_tan",
+    "Braarudosphaera.zero_tilt_skew",
+    "intended_correspondence",
+    "formal_claim_proved",
+    "paper_claim_locked"
+  ]
+}

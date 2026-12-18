@@ -5,12 +5,13 @@ Authors: Benjamin Stanley Frohman
 -/
 
 import Braarudosphaera_math
+import Semantics
 
 /-!
 # AxiomsCheck
 
-`#print axioms` for every theorem of `Braarudosphaera_math.lean` (the file attached to
-Zenodo draft 25139505), plus a `#check` of each statement.
+`#print axioms` for every theorem of `Braarudosphaera_math.lean` and `Semantics.lean`,
+plus a `#check` of each statement.
 -/
 
 #check @Braarudosphaera.euler_closure
@@ -20,6 +21,9 @@ Zenodo draft 25139505), plus a `#check` of each statement.
 #check @Braarudosphaera.skew_formula_A
 #check @Braarudosphaera.zero_tilt_tan
 #check @Braarudosphaera.zero_tilt_skew
+#check @intended_correspondence
+#check @formal_claim_proved
+#check @paper_claim_locked
 
 #print axioms Braarudosphaera.euler_closure
 #print axioms Braarudosphaera.phi_sq
@@ -28,3 +32,6 @@ Zenodo draft 25139505), plus a `#check` of each statement.
 #print axioms Braarudosphaera.skew_formula_A
 #print axioms Braarudosphaera.zero_tilt_tan
 #print axioms Braarudosphaera.zero_tilt_skew
+#print axioms intended_correspondence
+#print axioms formal_claim_proved
+#print axioms paper_claim_locked
