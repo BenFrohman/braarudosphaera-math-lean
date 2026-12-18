@@ -1,9 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this Lean module, please cite it and the accompanying preprint."
-title: "braarudosphaera-math-lean: official CI kernel certificate for Braarudosphaera_math.lean"
+message: "If you use this Lean module or manuscript, please cite it and the accompanying Zenodo record."
+title: "braarudosphaera-math-lean: Lean 4 formalization and Truth Gate for Braarudosphaera bigelowii pure-mathematics identities"
 type: software
+version: "1.1.2"
+date-released: "2026-12-18"
 license: Apache-2.0
 repository-code: "https://github.com/BenFrohman/braarudosphaera-math-lean"
+doi: "10.5281/zenodo.25373019"
 authors:
   - family-names: Frohman
     given-names: Benjamin Stanley
@@ -23,5 +26,6 @@ references:
       - family-names: Frohman
         given-names: Benjamin Stanley
         orcid: "https://orcid.org/0009-0006-7068-3718"
-    doi: "10.5281/zenodo.25139505"
+    doi: "10.5281/zenodo.25373019"
     year: 2026
+    notes: "Version 1.1.2; Concept DOI (all versions): 10.5281/zenodo.23898535"

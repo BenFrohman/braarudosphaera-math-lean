@@ -4,3 +4,4 @@ lake-packages/
 *.olean
 *.ilean
 *.hash
+truth-gate-report/
